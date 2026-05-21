@@ -161,3 +161,14 @@ ENGINE = InnoDB;
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
+
+-- -----------------------------------------------------
+-- Create Administrator for schema `tifosi`
+-- -----------------------------------------------------
+CREATE USER 'Administrator'@'localhost' IDENTIFIED BY 'Admin@Tifosi_BDD';
+
+-- -----------------------------------------------------
+-- Grant privileges to Administrator for schema `tifosi`
+-- -----------------------------------------------------
+GRANT ALL PRIVILEGES ON tifosi.* TO 'Administrator'@'localhost';
+FLUSH PRIVILEGES;
